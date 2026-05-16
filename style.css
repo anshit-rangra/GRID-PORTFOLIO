@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+
+main {
+    background-color: rgb(41, 41, 41);
+    height: 100%;
+    width: 100%;
+    padding: 2rem;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 1rem;
+    grid-template-areas: 
+    "one one two three four"
+    "one one two three five"
+    "six seven eight eight five"
+    "six seven eight eight nine"
+    "ten ten ten eleven eleven"
+    "ten ten ten eleven eleven"
+    ;
+}
+
+section {
+    border-radius: 25px;
+    background-color: transparent;
+    box-shadow: 10px 20px 10px black;
+}
+
+#one {
+    background-color: red;
+    grid-area: one;
+}
+
+#two {
+    
+    grid-area: two;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+    }
+
+}
+
+#three {
+    grid-area: three;
+    overflow: hidden;
+    
+    img {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+#four {
+    background-color: yellow;
+    grid-area: four;
+}
+
+#five {
+    background-color: violet;
+    grid-area: five;
+}
+
+#six {
+    
+    grid-area: six;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+#seven {
+    background-color: cyan;
+    grid-area: seven;
+}
+
+#eight {
+    
+    grid-area: eight;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+    }
+}
+
+#nine {
+    background-color: blue;
+    grid-area: nine;
+}
+
+#ten {
+    background-color: orangered;
+    grid-area: ten;
+}
+
+#eleven {
+    background-color: lavender;
+    grid-area: eleven;
+}
